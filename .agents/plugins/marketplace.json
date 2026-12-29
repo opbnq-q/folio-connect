@@ -1,0 +1,5 @@
+{
+  "name":"folio-local",
+  "interface":{"displayName":"Folio"},
+  "plugins":[{"name":"folio-connect","source":{"source":"local","path":"./plugins/folio-connect"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]
+}
