@@ -1,0 +1,6 @@
+{
+  "name":"folio-connect",
+  "version":"0.2.0",
+  "description":"Search explicitly shared Folio notes and propose drafts for approval on macOS.",
+  "mcpServers":{"folio":{"command":"${extensionPath}/plugins/folio-connect/bin/folio-mcp","timeout":30000,"trust":false}}
+}

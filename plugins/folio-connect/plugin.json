@@ -1,0 +1,8 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"folio-connect",
+  "version":"0.2.0",
+  "description":"Search selected Folio notes on this Mac, check the shared agenda and propose new notes for approval.",
+  "homepage":"https://github.com/opbnq-q/folio-connect",
+  "extensions":{"com.openai":{"requires_local_executor":true,"interface":{"displayName":"Folio Connect","shortDescription":"Work with shared Folio notes and draft new pages","category":"Productivity"}}}
+}
